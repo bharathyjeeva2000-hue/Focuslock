@@ -251,9 +251,7 @@ fun SettingsScreen(viewModel: SettingsViewModel) {
                     Text("About FocusLock v1.0.0", style = MaterialTheme.typography.titleMedium)
                     Spacer(modifier = Modifier.height(6.dp))
                     Text(
-                        text = "Privacy-first on-device session enforcement. All usage logs stay locally on your phone.
-
-Platform Limitation Disclosure: Standard Android applications cannot prevent a user from revoking Accessibility permissions, force-stopping the app in System Settings, or uninstalling the blocker.",
+                        text = "Privacy-first on-device session enforcement. All usage logs stay locally on your phone.\n\nPlatform Limitation Disclosure: Standard Android applications cannot prevent a user from revoking Accessibility permissions, force-stopping the app in System Settings, or uninstalling the blocker.",
                         style = MaterialTheme.typography.bodyMedium,
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
