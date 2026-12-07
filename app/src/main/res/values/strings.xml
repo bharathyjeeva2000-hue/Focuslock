@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">FocusLock</string>
+    <string name="accessibility_service_label">FocusLock Session Guard</string>
+    <string name="accessibility_service_description">Detects when a user-selected protected application opens so FocusLock can enforce session countdowns and close the application when its session expires. FocusLock never reads screen text, keystrokes, or personal messages.</string>
+</resources>
